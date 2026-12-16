@@ -3,36 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects | Your Name, Web Developer</title>
-  <meta name="description" content="Web development projects by Your Name, with a short description of each.">
-  <meta name="author" content="Your Name">
-  <meta property="og:title" content="Projects | Your Name">
-  <meta property="og:description" content="Web development projects by Your Name, with a short description of each.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="data:,">
+  <title>Projects | Kishore R</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to main content</a>
-  <header>
-    <p class="brand">Your Name</p>
-    <nav aria-label="Main">
-      <ul><li><a href="index.html">Home</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="contact.html">Contact</a></li></ul>
+  <header class="nav">
+    <a class="brand" href="index.html">Kishore R</a>
+    <nav>
+      <a href="index.html" >Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="contact.html" >Contact</a>
     </nav>
   </header>
-  <main id="main" tabindex="-1">
+  <main>
     <h1>Projects</h1>
-    <article aria-labelledby="p1">
-      <h2 id="p1">Portfolio website</h2>
-      <p>This multi-page site, built with semantic HTML and keyboard-friendly navigation.</p>
-    </article>
-    <article aria-labelledby="p2">
-      <h2 id="p2">Your second project</h2>
-      <p>Say what it does, what you used and what you learned.</p>
-    </article>
+    <p>Five projects across security and the web.</p>
+    <div class="grid">
+      <article><h3>Password strength checker</h3><p>Rates a password as you type and suggests how to make it stronger.</p><p class="tech">HTML, CSS, JavaScript</p></article>
+      <article><h3>Phishing URL detector</h3><p>Flags suspicious links using warning signs such as odd domains and missing HTTPS.</p><p class="tech">Python</p></article>
+      <article><h3>Port scanner</h3><p>Finds open ports on a machine you own or have permission to test.</p><p class="tech">Python, sockets</p></article>
+      <article><h3>File encryption tool</h3><p>Encrypts and decrypts files with a password.</p><p class="tech">Python, cryptography</p></article>
+      <article><h3>Portfolio website</h3><p>This three-page responsive site, with a shared stylesheet.</p><p class="tech">HTML, CSS, Git</p></article>
+    </div>
   </main>
-  <footer>
-    <p>&copy; 2026 Your Name</p>
-  </footer>
+  <footer>© 2026 Kishore R</footer>
 </body>
 </html>

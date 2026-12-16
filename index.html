@@ -3,40 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | Your Name, Web Developer</title>
-  <meta name="description" content="Portfolio of Your Name, a web developer building accessible, semantic websites.">
-  <meta name="author" content="Your Name">
-  <meta property="og:title" content="Home | Your Name">
-  <meta property="og:description" content="Portfolio of Your Name, a web developer building accessible, semantic websites.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="data:,">
+  <title>Home | Kishore R</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to main content</a>
-  <header>
-    <p class="brand">Your Name</p>
-    <nav aria-label="Main">
-      <ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul>
+  <header class="nav">
+    <a class="brand" href="index.html">Kishore R</a>
+    <nav>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="projects.html" >Projects</a>
+      <a href="contact.html" >Contact</a>
     </nav>
   </header>
-  <main id="main" tabindex="-1">
-    <section aria-labelledby="intro">
-      <h1 id="intro">I build websites everyone can use</h1>
-      <p>I’m Your Name, a web developer learning to write clean, accessible HTML.</p>
-      <p><a href="projects.html">See my projects</a></p>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>I build websites and learn how to protect them.</h1>
+        <p>I’m Kishore R, a second-year student (3rd semester) at St. Joseph’s Institute of Technology, focused on cyber security and web development.</p>
+        <a class="button" href="projects.html">See my projects</a>
+        <a class="button outline" href="contact.html">Contact me</a>
+      </div>
+      <pre class="terminal">$ whoami
+kishore_r
+
+$ cat interests.txt
+cyber security
+web development
+
+$ status
+open to internships</pre>
     </section>
-    <section aria-labelledby="skills">
-      <h2 id="skills">Skills</h2>
-      <ul>
-        <li>Semantic HTML5</li>
-        <li>CSS layouts that work on phones</li>
-        <li>Web accessibility (WCAG)</li>
-      </ul>
-    </section>
+    <h2>Skills</h2>
+    <div class="grid">
+      <article><h3>Web development</h3><p>HTML, CSS, JavaScript, responsive design, Git and GitHub.</p></article>
+      <article><h3>Cyber security</h3><p>Networking basics, Linux, OWASP Top 10, password and web security.</p></article>
+      <article><h3>Currently learning</h3><p>Python scripting, ethical hacking and secure coding.</p></article>
+    </div>
   </main>
-  <footer>
-    <p>&copy; 2026 Your Name</p>
-  </footer>
+  <footer>© 2026 Kishore R</footer>
 </body>
 </html>
